@@ -1,0 +1,10 @@
+name: NoDiamonds
+version: '1.0.0'
+main: de.robinbr26.nodiamonds.NoDiamonds
+api-version: '1.21'
+author: RobinBr26
+description: Prevents all crafting recipes that contain diamonds.
+commands:
+  nodiamonds:
+    description: Shows plugin info
+    usage: /nodiamonds
